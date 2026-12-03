@@ -342,7 +342,7 @@ bind ^Y redo main
 
 bind F3 findnext all
 bind F15 findprevious all # Shift+F3
-bind ^L zap main
+bind ^U zap main
 bind ^H replace all
 bind ^G gotoline all
 bind ^\ comment main

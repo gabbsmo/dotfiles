@@ -32,8 +32,8 @@ The goal is that the same key does the same thing in the shell, less / man, tmux
 | Ctrl+Z / Ctrl+Y         | Undo / redo                                     |       |            |      |   ✓   |  ✓   |    ✓     |
 | Ctrl+Q                  | Quit                                            |       |     ✓      |  ✓   |   ✓   |  ✓   |          |
 | Ctrl+W, Ctrl+Backspace¹ | Delete word backwards                           |   ✓   |     ✓      |  ✓   |   ✓   |      |          |
-| Ctrl+U                  | Clear command line / delete line                |   ✓   |            |      |   ✓   |      |    ✓     |
-| Ctrl+L                  | Delete line (nano), remove multi-cursor (micro) |       |            |      |   ✓   |  ✓   |    ✓     |
+| Ctrl+U                  | Clear command line / delete line                |   ✓   |            |      |   ✓   |  ✓   |    ✓     |
+| Ctrl+L                  | Remove multi-cursor                             |       |            |      |   ✓   |      |    ✓     |
 | Ctrl+\\                 | Toggle comment                                  |       |            |      |   ✓   |  ✓   |    ✓     |
 | Ctrl+D / Ctrl+Alt+D     | Add / skip multi-cursor                         |       |            |      |   ✓   |      |    ✓     |
 | Shift+Alt+Down          | Duplicate line                                  |       |            |      |   ✓   |      |    ✓     |
