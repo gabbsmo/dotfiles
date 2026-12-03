@@ -1,0 +1,44 @@
+{
+	"Alt-/": "lua:comment.comment", // Added by comment plugin. Remap to w/e if you want.
+	"Alt-;": "PlayMacro", // Same as nano. Default: Ctrl+J
+	"Alt-:": "ToggleMacro", // Same as nano. Default: Ctrl+U
+	"AltShiftDown": "DuplicateLine", // Default: Ctrl+D
+	"Alt-w": "NextSplit", // Default: Ctrl+W
+	"Ctrl-d": "SpawnMultiCursor",
+	"Ctrl-Alt-d": "SkipMultiCursor",
+	"Ctrl-l": "RemoveMultiCursor", // Shift+Alt+d doesn't work, and Ctrl+L is available
+	"Ctrl-Alt-f": "FindLiteral",
+	"Ctrl-f": "Find", // less search is always regex so we should get used to it being the default
+	"Ctrl-g": "command-edit:goto ",
+	"Ctrl-p": "CommandMode",
+	"Ctrl-w": "DeleteWordLeft", // All prompts can delete word with Ctrl+W. Use keyd-application-mapper to reroute Ctrl+Backspace key in terminal.
+	"Ctrl-Delete": "DeleteWordRight",
+	"Ctrl-u": "DeleteLine",
+	"Ctrl-Shift-End": "SelectToEnd",
+	"Ctrl-Shift-Home": "SelectToStart",
+	"CtrlBackslash": "lua:comment.comment",
+	"CtrlUnderscore": "lua:comment.comment", // Added by comment plugin. Remap to w/e if you want.
+	"F1": "ToggleHelp", // Default: Ctrl+G
+	"F3": "FindNext",
+	"Shift-F3": "FindPrevious",
+
+	// Many terminals (e.g. GNOME Terminal) sends Ctrl+Backspace as Ctrl+H
+	// see https://github.com/micro-editor/micro/issues/2258
+	// - l = Literal
+	// - a = All
+	"OldBackspace": "command-edit:replace -l -a ", // Ctrl+H
+	
+	"command": {
+		// Every other prompt (readline,bash,less,tmux) can be aborted with Ctrl+C
+		// tmux can abort with Escape
+		// readline/less can bind kill-whole-line/abort to Escape with quirks
+		"Ctrl-C": "AbortCommand"
+	},
+
+	// Unfortunately, the bindings list (Alt+G) is hard coded.
+	// ¯\_(ツ)_/¯
+	// https://github.com/micro-editor/micro/issues/3063
+	// https://github.com/micro-editor/micro/issues/3702
+	// https://github.com/micro-editor/micro/pull/3706
+	"Alt-g": "command:hsplit ~/.config/micro/bindings.json"
+}

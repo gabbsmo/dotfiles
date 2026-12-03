@@ -1,0 +1,21 @@
+{
+	// Disable auto close quotes, braces
+	"autoclose": false,
+	
+	// Workaround for Ctrl+Shift+End/Home in tmux. 
+	// See https://github.com/micro-editor/micro/issues/983
+	"xterm": true,
+
+	// Create path to file if it doesn't exist on save
+	"mkparents": true,
+
+	// Unfortunately, the bindings list (Alt+G) is hard coded
+	// and don't show custom key bindings.
+	// Custom binding in bindings.json opens that same file
+	// in a horizontal split instead.
+	// ¯\_(ツ)_/¯
+	// https://github.com/micro-editor/micro/issues/3063
+	// https://github.com/micro-editor/micro/issues/3702
+	// https://github.com/micro-editor/micro/pull/3706
+	"statusformatr": "M-g: bindings, $(bind:ToggleHelp): help"
+}

@@ -1,0 +1,33 @@
+# .inputrc is the configuration file for readline
+# which is also the default command line for bash
+# and it has a rather arcane key binding syntax.
+#
+# Use `showkey -a` find non printing characters. E.g.:
+# 
+# | description | showkey | readline |
+# | ----------- | ------- | -------- |
+# | Escape      | ^[      | \e       |
+# | Ctrl+C      | ^C      | \C-c     |
+#
+# More in `man readline`
+
+# PowerShell/zsh style tab completion
+TAB: menu-complete
+"\e[Z": menu-complete-backward # Shift+Tab
+"\C-@": possible-completions # Ctrl+Space
+set completion-ignore-case on
+
+# Escape to clear line technically works
+# but there is a delay and interfere with
+# escape sequence key bindings.
+# Use Ctrl+C to abort the line. Works
+# everywhere for cancelling prompts.
+# "\e": kill-whole-line
+
+# Delete word backwards
+# Alt+Backspace only works everywhere, except tmux's command prompt.
+# Terminal emulators often send Ctrl+Backspace as Ctrl+H which
+# conflicts with search and replace in text editors.
+# Ctrl+W works everywhere (with bindings). See: .lesskey
+# 
+# "\C-H": backward-kill-word # Ctrl+Backspace

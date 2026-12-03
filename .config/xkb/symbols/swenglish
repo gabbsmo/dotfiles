@@ -1,0 +1,9 @@
+// Swedish layout with ÅÄÖ replaced with backslash, braces and brackets for easier coding
+default partial
+xkb_symbols "swenglish" {
+    include "se(nodeadkeys)"
+
+    key <AD11>	{ [    backslash,      slash,      aring,       Aring ] };
+    key <AC10>	{ [  bracketleft,  braceleft, odiaeresis,  Odiaeresis ] };
+    key <AC11>	{ [ bracketright, braceright, adiaeresis,  Adiaeresis ] };
+};

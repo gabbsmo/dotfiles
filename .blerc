@@ -1,0 +1,85 @@
+# Ble.sh is a readline replacement that improves
+# line editing in bash. Notably, it has:
+# - Arrow selection in completion menu
+# - Shift+Arrow selection
+# - Shift+End/Home selection, in tmux at least
+# - Multiline editing with Alt+Enter (like Excel)
+#
+# However, ble.sh is very noisy out of the box, in my opinion.
+# This config removes most coloring and highlighting.
+
+# fzf based history search, but I prefer hstr (see .bashrc)
+# ble-import -d integration/fzf-key-bindings
+
+# No gray inline suggestion, no auto popup menu
+bleopt complete_auto_complete=
+bleopt complete_auto_history=
+bleopt complete_auto_menu=
+bleopt complete_menu_complete_opts=hidden
+
+# No syntax coloring
+bleopt highlight_syntax=
+bleopt highlight_filename=
+bleopt highlight_variable=
+
+# Plain completion menu
+bleopt complete_menu_color=
+bleopt complete_menu_color_match=
+ble-face region_insert=none
+ble-bind -f 'C-SP' 'complete show_menu' # Ctrl+Space
+
+# Ctrl+A to select all
+function ble/widget/my/select-all {
+  _ble_edit_mark=0
+  _ble_edit_ind=${#_ble_edit_str}
+  _ble_edit_mark_active=1
+}
+ble-bind -f 'C-a' 'my/select-all'
+
+# Ctrl+C to copy selection to clipboard, or cancel (multiline)
+if command -v xclip > /dev/null; then
+	function ble/widget/my/copy-selection-or-cancel {
+	  if [[ $_ble_edit_mark_active ]]; then
+	    local beg=$_ble_edit_ind end=$_ble_edit_mark tmp
+	    ((beg > end)) && { tmp=$beg; beg=$end; end=$tmp; }
+	    printf %s "${_ble_edit_str:beg:end-beg}" | xclip -r -selection clipboard
+	    _ble_edit_mark_active=
+	  else
+	    ble/widget/discard-line
+	  fi
+	}
+	ble-bind -f 'C-c' 'my/copy-selection-or-cancel'
+fi
+
+# Alt+X to cut selection to clipboard
+# Ctrl+X doesn't work because Ctrl+X is a prefix key for other commands
+if command -v xclip > /dev/null; then
+	function ble/widget/my/cut-selection {
+	  if [[ $_ble_edit_mark_active ]]; then
+	    local beg=$_ble_edit_ind end=$_ble_edit_mark tmp
+	    ((beg > end)) && { tmp=$beg; beg=$end; end=$tmp; }
+	    printf %s "${_ble_edit_str:beg:end-beg}" | xclip -r -selection clipboard
+	    ble/widget/.delete-range "$beg" "$end"
+	    _ble_edit_mark_active=
+	  fi
+	}
+	ble-bind -f 'M-x' 'my/cut-selection'
+fi
+
+# Alt+V to paste from clipboard (replaces selection if active)
+# Ctrl+Alt+V works everywhere, but doesn't replace selection
+# It gets inconsistent and weird
+# if command -v xclip > /dev/null; then
+# 	function ble/widget/my/paste-from-clipboard {
+# 	  local text
+# 	  text=$(xclip -o -selection clipboard 2>/dev/null) || return 1
+# 	  if [[ $_ble_edit_mark_active ]]; then
+# 	    local beg=$_ble_edit_ind end=$_ble_edit_mark tmp
+# 	    ((beg > end)) && { tmp=$beg; beg=$end; end=$tmp; }
+# 	    ble/widget/.delete-range "$beg" "$end"
+# 	    _ble_edit_mark_active=
+# 	  fi
+# 	  ble/widget/insert-string "$text"
+# 	}
+# 	ble-bind -f 'M-v' 'my/paste-from-clipboard'
+# fi

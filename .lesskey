@@ -1,0 +1,64 @@
+# Find non printing characters: showkey -a
+# Binding syntax: man lesskey
+# Available commands: man less
+
+#command
+
+# F1
+^[OP help
+
+# Ctrl+Q
+^Q quit
+
+# Ctrl+F
+^F forw-search
+
+# F3, Shift+F3
+^[OR    repeat-search
+^[[1;2R reverse-search
+
+# Home, Ctrl+Home
+\kh     goto-line
+^[[1;5H goto-line
+
+# End, Ctrl+End
+\ke     goto-end
+^[[1;5F goto-end
+
+# PgDn, PgUp
+\kD forw-scroll
+\kU back-scroll
+
+
+#line-edit
+
+# Unfortunately there are quirks with binding
+# Ctrl+Backspace in terminal apps.
+# GNOME Terminal (e.g.) sends it as Ctrl+H
+# Also see ~/.config/micro/bindings.json where
+# Ctrl+H is bound as `oldbackspace` (for replace).
+#
+# Alt/Escape+Backspace works in readline and less.
+# Ctrl+W works by default in readline and tmux command-prompt.
+# In less and micro we can bind Ctrl+W.
+# \kB word-backspace
+^W word-backspace
+
+# Ctrl+Delete
+\kX     word-delete
+^[[3;5~ word-delete
+
+# Ctrl-Right, Ctrl-Left
+\kR     word-right
+^[[1;5C word-right
+\kL     word-left
+^[[1;5D word-left
+
+# You may bind Escape to abort (e.g. search) 
+# but you need to press it twice.
+# Ctrl+C to abort prompts works everywhere.
+#\e abort 
+
+
+
+
