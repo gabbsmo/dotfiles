@@ -121,7 +121,7 @@ These are kept for reference only.
 ## Copy changes to repo
 
 ```sh
-cp --parents -vrt git/dotfiles .bashrc .lesskey .inputrc .nanorc .tmux.conf .zshrc .blerc .config/micro/settings.json .config/micro/bindings.json .config/keyd/app.conf .config/xkb/symbols/swenglish .config/xkb/rules/evdev.xml .config/VSCodium/User/keybindings.json .config/VSCodium/User/settings.json .config/powershell/Microsoft.PowerShell_profile.ps1
+cp --parents -vrt git/dotfiles .bashrc .bash_aliases .lesskey .inputrc .nanorc .tmux.conf .zshrc .blerc .config/micro/settings.json .config/micro/bindings.json .config/keyd/app.conf .config/xkb/symbols/swenglish .config/xkb/rules/evdev.xml .config/VSCodium/User/keybindings.json .config/VSCodium/User/settings.json .config/powershell/Microsoft.PowerShell_profile.ps1
 ```
 
 ## Contributing
