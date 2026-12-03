@@ -54,11 +54,10 @@
 \kL     word-left
 ^[[1;5D word-left
 
+# Ctrl+U
+^U abort
+
 # You may bind Escape to abort (e.g. search) 
 # but you need to press it twice.
 # Ctrl+C to abort prompts works everywhere.
 #\e abort 
-
-
-
-
