@@ -33,32 +33,32 @@ The goal is that the same key does the same thing in the shell, less / man, tmux
 |-------------------------|-------------------------------------------------|:-----:|:----------:|:----:|:-----:|:----:|:--------:|
 | F1                      | Help (toggles the status bar in tmux)           |   ✓²  |     ✓      |  ✓   |   ✓   |  ✓   |          |
 | F2                      | Enter/leave tmux copy mode                      |   ✓²  |     ✓²     |  ✓   |       |      |          |
-| Ctrl+F                  | Search (regex in less, tmux, micro)             |       |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
-| Ctrl+Alt+F              | Search (literal)                                |       |            |  ✓   |   ✓   |      |          |
-| F3 / Shift+F3           | Next / previous match                           |       |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
-| Ctrl+H                  | Replace                                         |       |            |      |   ✓   |  ✓   |    ✓     |
-| Ctrl+G                  | Go to line                                      |       |            |      |   ✓   |  ✓   |    ✓     |
-| Shift+Arrows            | Select text                                     |       |            |  ✓   |   ✓   |  ✓   |    ✓     |
-| Alt+Drag                | Rectangular selection                           |   ✓²  |            |  ✓   |       |      |          |
+| Alt+G                   | List key bindings                               |   ✓²  |            |  ✓   |   ✓   |      |          |
 | Alt+X                   | Cut command line to clipboard                   |   ✓   |            |      |       |      |          |
-| Ctrl+C                  | Copy selection, or cancel                       |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
-| Ctrl+X / Ctrl+V         | Cut / paste                                     |       |            |      |   ✓   |  ✓   |    ✓     |
-| Ctrl+Shift+V            | Paste (via the terminal)                        |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |          |
-| Ctrl+Z / Ctrl+Y         | Undo / redo                                     |       |            |      |   ✓   |  ✓   |    ✓     |
+| Ctrl+R                  | Interactive history search (hstr or fzf)        |   ✓   |            |      |       |      |          |
+| Ctrl+X Ctrl+E           | Edit command line in `$EDITOR` (runs on exit!)  |   ✓   |            |      |       |      |          |
+| Tab / Shift+Tab         | Cycle completions                               |   ✓   |            |      |       |      |          |
+| Ctrl+Space              | List completions                                |   ✓   |            |      |       |      |          |
 | Ctrl+Left / Ctrl+Right  | Jump word (add Shift to select)                 |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
 | Ctrl+Delete             | Delete word forwards                            |   ✓   |     ✓      |      |   ✓   |  ✓   |    ✓     |
 | Ctrl+W, Ctrl+Backspace¹ | Delete word backwards                           |   ✓   |     ✓      |  ✓   |   ✓   |      |          |
 | Ctrl+U                  | Clear command line / delete line                |   ✓   |     ✓      |      |   ✓   |  ✓   |    ✓     |
+| Ctrl+F                  | Search (regex in less, tmux, micro)             |       |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
+| Ctrl+Alt+F              | Search (literal)                                |       |            |  ✓   |   ✓   |      |          |
+| F3 / Shift+F3           | Next / previous match                           |       |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
+| Shift+Arrows            | Select text                                     |       |            |  ✓   |   ✓   |  ✓   |    ✓     |
+| Alt+Drag                | Rectangular selection                           |   ✓²  |            |  ✓   |       |      |          |
+| Ctrl+C                  | Copy selection, or cancel                       |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
+| Ctrl+X / Ctrl+V         | Cut / paste                                     |       |            |      |   ✓   |  ✓   |    ✓     |
+| Ctrl+Shift+V            | Paste (via the terminal)                        |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |          |
+| Ctrl+H                  | Replace                                         |       |            |      |   ✓   |  ✓   |    ✓     |
+| Ctrl+G                  | Go to line                                      |       |            |      |   ✓   |  ✓   |    ✓     |
+| Ctrl+\\                 | Toggle comment                                  |       |            |      |   ✓   |  ✓   |    ✓     |
 | Shift+Alt+Down          | Duplicate line                                  |       |            |      |   ✓   |      |    ✓     |
 | Ctrl+D / Ctrl+Alt+D     | Add / skip multi-cursor                         |       |            |      |   ✓   |      |    ✓     |
 | Ctrl+L                  | Remove multi-cursor                             |       |            |      |   ✓   |      |    ✓     |
-| Ctrl+\\                 | Toggle comment                                  |       |            |      |   ✓   |  ✓   |    ✓     |
-| Ctrl+R                  | Interactive history search (hstr or fzf)        |   ✓   |            |      |       |      |          |
+| Ctrl+Z / Ctrl+Y         | Undo / redo                                     |       |            |      |   ✓   |  ✓   |    ✓     |
 | Ctrl+Q                  | Quit                                            |       |     ✓      |  ✓   |   ✓   |  ✓   |          |
-| Ctrl+X Ctrl+E           | Edit command line in `$EDITOR` (runs on exit!)  |   ✓   |            |      |       |      |          |
-| Tab / Shift+Tab         | Cycle completions                               |   ✓   |            |      |       |      |          |
-| Ctrl+Space              | List completions                                |   ✓   |            |      |       |      |          |
-| Alt+G                   | List key bindings                               |   ✓²  |            |  ✓   |   ✓   |      |          |
 
 ¹ GNOME Terminal sends Ctrl+Backspace as Ctrl+H. [keyd](https://github.com/rvaiya/keyd) remaps it to Ctrl+W there; see [.config/keyd/app.conf](.config/keyd/app.conf).
 
