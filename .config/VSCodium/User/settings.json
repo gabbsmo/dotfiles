@@ -6,5 +6,7 @@
     "workbench.startupEditor": "none",
     "workbench.editor.restoreEditors": false,
     "window.restoreWindows": "none",
-    "git.enableSmartCommit": true
+    "git.enableSmartCommit": true,
+    "git.confirmSync": false,
+    "git.autofetch": true
 }
