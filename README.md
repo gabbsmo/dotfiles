@@ -2,6 +2,19 @@
 
 Terminal configs for people who never learned vi or emacs keys and don't want to.
 
+## Licensing
+
+Some files contain code from elsewhere as of 2026-12-03, under these licenses:
+
+- .bashrc: GPLv3 or later, from Debian's `/etc/skel/.bashrc` (bash package)
+- .nanorc: GPLv3 or later, from nano's `sample.nanorc`
+- .zshrc:  Expat, from Debian's `newuser.zshrc.recommended`
+- HSTR snippet in .bashrc and .zshrc: Apache-2.0
+
+Because of this, the project is licensed under GPLv3. Files derived from Debian defaults keep the license of their origin.
+
+Copyright (C) 2026 Gabriel Smoljar
+
 ## Who is this for?
 
 You'll get the most out of this if you:
