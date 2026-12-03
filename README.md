@@ -33,9 +33,9 @@ The goal is that the same key does the same thing in the shell, less / man, tmux
 | Ctrl+Q                  | Quit                                            |       |     ✓      |  ✓   |   ✓   |  ✓   |          |
 | Ctrl+W, Ctrl+Backspace¹ | Delete word backwards                           |   ✓   |     ✓      |  ✓   |   ✓   |      |          |
 | Ctrl+U                  | Clear command line / delete line                |   ✓   |            |      |   ✓   |  ✓   |    ✓     |
+| Ctrl+D / Ctrl+Alt+D     | Add / skip multi-cursor                         |       |            |      |   ✓   |      |    ✓     |
 | Ctrl+L                  | Remove multi-cursor                             |       |            |      |   ✓   |      |    ✓     |
 | Ctrl+\\                 | Toggle comment                                  |       |            |      |   ✓   |  ✓   |    ✓     |
-| Ctrl+D / Ctrl+Alt+D     | Add / skip multi-cursor                         |       |            |      |   ✓   |      |    ✓     |
 | Shift+Alt+Down          | Duplicate line                                  |       |            |      |   ✓   |      |    ✓     |
 | Alt+G                   | List key bindings                               |   ✓²  |            |  ✓   |   ✓   |      |          |
 | Alt+Drag                | Rectangular selection                           |   ✓²  |            |  ✓   |       |      |          |
