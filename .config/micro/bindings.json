@@ -29,7 +29,7 @@
 	"OldBackspace": "command-edit:replace -l -a ", // Ctrl+H
 	
 	"command": {
-		"Ctrl-u": "AbortCommand"
+		"Ctrl-c": "AbortCommand"
 	},
 
 	// Unfortunately, the bindings list (Alt+G) is hard coded.

@@ -4,9 +4,10 @@
 
 #command
 
-^F forw-search
-^G goto-line
-^Q quit
+^F   forw-search
+\e^F back-search
+^G   goto-line
+^Q   quit
 
 # F1
 ^[OP help

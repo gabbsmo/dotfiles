@@ -40,15 +40,15 @@ The goal is that the same key does the same thing in the shell, less / man, tmux
 | Tab / Shift+Tab         | Cycle completions                               |   ✓   |            |      |       |      |          |
 | Ctrl+Space              | List completions                                |   ✓   |            |      |       |      |          |
 | Ctrl+Left / Ctrl+Right  | Jump word (add Shift to select)                 |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
-| Ctrl+Delete             | Delete word forwards                            |   ✓   |     ✓      |      |   ✓   |  ✓   |    ✓     |
 | Ctrl+W, Ctrl+Backspace¹ | Delete word backwards                           |   ✓   |     ✓      |  ✓   |   ✓   |      |          |
-| Ctrl+U                  | Clear command line / delete line                |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
+| Ctrl+Delete             | Delete word forwards                            |   ✓   |     ✓      |      |   ✓   |  ✓   |    ✓     |
+| Ctrl+U                  | Clear command line / delete line                |   ✓   |            |      |   ✓   |  ✓   |    ✓     |
 | Ctrl+F                  | Search (regex in less, tmux, micro)             |       |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
-| Ctrl+Alt+F              | Search (literal)                                |       |            |  ✓   |   ✓   |      |          |
+| Ctrl+Alt+F              | Search (literal / backwards in less)            |       |     ✓      |  ✓   |   ✓   |      |          |
 | F3 / Shift+F3           | Next / previous match                           |       |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
 | Shift+Arrows            | Select text                                     |       |            |  ✓   |   ✓   |  ✓   |    ✓     |
 | Alt+Drag                | Rectangular selection                           |   ✓²  |            |  ✓   |       |      |          |
-| Ctrl+C                  | Copy selection                                  |       |            |  ✓   |   ✓   |  ✓   |    ✓     |
+| Ctrl+C                  | Copy selection / Cancel                         |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
 | Ctrl+Shift+V            | Paste (via the terminal)                        |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |          |
 | Ctrl+X / Ctrl+V         | Cut / paste                                     |       |            |      |   ✓   |  ✓   |    ✓     |
 | Ctrl+H                  | Replace                                         |       |            |      |   ✓   |  ✓   |    ✓     |
