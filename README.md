@@ -32,7 +32,7 @@ The goal is that the same key does the same thing in the shell, less / man, tmux
 | Shortcut                | Action                                          | Shell | less / man | tmux | micro | nano | VSCodium |
 |-------------------------|-------------------------------------------------|:-----:|:----------:|:----:|:-----:|:----:|:--------:|
 | F1                      | Help (toggles the status bar in tmux)           |   ✓²  |     ✓      |  ✓   |   ✓   |  ✓   |          |
-| F2                      | Enter/leave tmux copy mode                      |   ✓²  |     ✓²     |  ✓   |       |      |          |
+| F2                      | Toggle tmux copy mode                           |   ✓²  |     ✓²     |  ✓   |       |      |          |
 | Alt+G                   | List key bindings                               |   ✓²  |            |  ✓   |   ✓   |      |          |
 | Alt+X                   | Cut command line to clipboard                   |   ✓   |            |      |       |      |          |
 | Ctrl+R                  | Interactive history search (hstr or fzf)        |   ✓   |            |      |       |      |          |
@@ -42,18 +42,18 @@ The goal is that the same key does the same thing in the shell, less / man, tmux
 | Ctrl+Left / Ctrl+Right  | Jump word (add Shift to select)                 |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
 | Ctrl+Delete             | Delete word forwards                            |   ✓   |     ✓      |      |   ✓   |  ✓   |    ✓     |
 | Ctrl+W, Ctrl+Backspace¹ | Delete word backwards                           |   ✓   |     ✓      |  ✓   |   ✓   |      |          |
-| Ctrl+U                  | Clear command line / delete line                |   ✓   |     ✓      |      |   ✓   |  ✓   |    ✓     |
+| Ctrl+U                  | Clear command line / delete line                |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
 | Ctrl+F                  | Search (regex in less, tmux, micro)             |       |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
 | Ctrl+Alt+F              | Search (literal)                                |       |            |  ✓   |   ✓   |      |          |
 | F3 / Shift+F3           | Next / previous match                           |       |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
 | Shift+Arrows            | Select text                                     |       |            |  ✓   |   ✓   |  ✓   |    ✓     |
 | Alt+Drag                | Rectangular selection                           |   ✓²  |            |  ✓   |       |      |          |
-| Ctrl+C                  | Copy selection, or cancel                       |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
-| Ctrl+X / Ctrl+V         | Cut / paste                                     |       |            |      |   ✓   |  ✓   |    ✓     |
+| Ctrl+C                  | Copy selection                                  |       |            |  ✓   |   ✓   |  ✓   |    ✓     |
 | Ctrl+Shift+V            | Paste (via the terminal)                        |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |          |
+| Ctrl+X / Ctrl+V         | Cut / paste                                     |       |            |      |   ✓   |  ✓   |    ✓     |
 | Ctrl+H                  | Replace                                         |       |            |      |   ✓   |  ✓   |    ✓     |
 | Ctrl+G                  | Go to line                                      |       |            |      |   ✓   |  ✓   |    ✓     |
-| Ctrl+\\                 | Toggle comment                                  |       |            |      |   ✓   |  ✓   |    ✓     |
+| Ctrl+\\ / Ctrl+å        | Toggle comment                                  |       |            |      |   ✓   |  ✓   |    ✓     |
 | Shift+Alt+Down          | Duplicate line                                  |       |            |      |   ✓   |      |    ✓     |
 | Ctrl+D / Ctrl+Alt+D     | Add / skip multi-cursor                         |       |            |      |   ✓   |      |    ✓     |
 | Ctrl+L                  | Remove multi-cursor                             |       |            |      |   ✓   |      |    ✓     |

@@ -29,10 +29,7 @@
 	"OldBackspace": "command-edit:replace -l -a ", // Ctrl+H
 	
 	"command": {
-		// Every other prompt (readline,bash,less,tmux) can be aborted with Ctrl+C
-		// tmux can abort with Escape
-		// readline/less can bind kill-whole-line/abort to Escape with quirks
-		"Ctrl-C": "AbortCommand"
+		"Ctrl-u": "AbortCommand"
 	},
 
 	// Unfortunately, the bindings list (Alt+G) is hard coded.

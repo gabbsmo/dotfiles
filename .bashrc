@@ -186,12 +186,11 @@ else
 fi
 
 # less settings:
-# - --mouse (for tmux)
-# - Restore apt options lost when LESS is exported
-#   - R = coloring
-#   - F = quit if one screen
+# - R = coloring
+# - F = quit if one screen
+export LESS='-RF --incsearch'
 if [ -n "$TMUX" ]; then
-	export LESS='-RF --incsearch --mouse --wheel-lines 5'
+	export LESS="$LESS --mouse --wheel-lines 5"
 fi
 
 # Text editor that (unlike nano):
@@ -214,9 +213,11 @@ if command -v xclip > /dev/null; then
 	    fi
 	}
 
-	stty kill undef # Stops tty from overriding C-u as unix-line-discard
+	# Stops tty from overriding C-u as unix-line-discard
+	# Readline still has Ctrl+x Backspace for backward-kill-line
+	stty kill undef 
 	bind -x '"\C-x\C-k": _copy_to_clipboard'
-	bind    '"\C-u": kill-whole-line' # Consistent with less
+	bind    '"\C-u": kill-whole-line'
 	bind    '"\ex": "\C-x\C-k\C-u"'
 fi
 
@@ -227,7 +228,8 @@ bind '"\C-w": backward-kill-word'
 
 # Welcome message for tmux
 if [ -n "$TMUX" ] && [ -z "$_hide_help" ]; then
-	printf "F1: Help\nYou can hide this message by launching: tmux new-session -e _hide_help=1\n"
+	printf "F1: Help\n"
+	printf "You can hide this message by launching: tmux new-session -e _hide_help=1\n"
 fi
 
 # TL;DR: Use Ctrl+C to copy and Ctrl+Shift+V to paste.
