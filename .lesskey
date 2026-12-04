@@ -4,14 +4,12 @@
 
 #command
 
-# F1
-^[OP help
-
-# Ctrl+Q
+^F forw-search
+^G goto-line
 ^Q quit
 
-# Ctrl+F
-^F forw-search
+# F1
+^[OP help
 
 # F3, Shift+F3
 ^[OR    repeat-search

@@ -52,7 +52,7 @@ The goal is that the same key does the same thing in the shell, less / man, tmux
 | Ctrl+Shift+V            | Paste (via the terminal)                        |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |          |
 | Ctrl+X / Ctrl+V         | Cut / paste                                     |       |            |      |   ✓   |  ✓   |    ✓     |
 | Ctrl+H                  | Replace                                         |       |            |      |   ✓   |  ✓   |    ✓     |
-| Ctrl+G                  | Go to line                                      |       |            |      |   ✓   |  ✓   |    ✓     |
+| Ctrl+G                  | Go to line                                      |       |     ✓      |      |   ✓   |  ✓   |    ✓     |
 | Ctrl+\\ / Ctrl+å        | Toggle comment                                  |       |            |      |   ✓   |  ✓   |    ✓     |
 | Shift+Alt+Down          | Duplicate line                                  |       |            |      |   ✓   |      |    ✓     |
 | Ctrl+D / Ctrl+Alt+D     | Add / skip multi-cursor                         |       |            |      |   ✓   |      |    ✓     |
