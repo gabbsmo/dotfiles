@@ -27,42 +27,40 @@ The goal is that the same key does the same thing in the shell, less / man, tmux
 
 ## Keyboard shortcuts
 
-✓ = works there. "tmux" means tmux copy mode (enter it with F2).
-
-| Shortcut                | Action                                          | Shell | less / man | tmux | micro | nano | VSCodium |
-|-------------------------|-------------------------------------------------|:-----:|:----------:|:----:|:-----:|:----:|:--------:|
-| F1                      | Help (toggles the status bar in tmux)           |   ✓²  |     ✓      |  ✓   |   ✓   |  ✓   |          |
-| F2                      | Toggle tmux copy mode                           |   ✓²  |     ✓²     |  ✓   |       |      |          |
-| Alt+G                   | List key bindings                               |   ✓²  |            |  ✓   |   ✓   |      |          |
-| Alt+X                   | Cut command line to clipboard                   |   ✓   |            |      |       |      |          |
-| Ctrl+R                  | Interactive history search (hstr or fzf)        |   ✓   |            |      |       |      |          |
-| Ctrl+X Ctrl+E           | Edit command line in `$EDITOR` (runs on exit!)  |   ✓   |            |      |       |      |          |
-| Tab / Shift+Tab         | Cycle completions                               |   ✓   |            |      |       |      |          |
-| Ctrl+Space              | List completions                                |   ✓   |            |      |       |      |          |
-| Ctrl+Left / Ctrl+Right  | Jump word (add Shift to select)                 |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
-| Ctrl+W, Ctrl+Backspace¹ | Delete word backwards                           |   ✓   |     ✓      |  ✓   |   ✓   |      |          |
-| Ctrl+Delete             | Delete word forwards                            |   ✓   |     ✓      |      |   ✓   |  ✓   |    ✓     |
-| Ctrl+U                  | Clear command line / delete line                |   ✓   |            |      |   ✓   |  ✓   |    ✓     |
-| Ctrl+F                  | Search (regex in less, tmux, micro)             |       |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
-| Ctrl+Alt+F              | Search (literal / backwards in less)            |       |     ✓      |  ✓   |   ✓   |      |          |
-| F3 / Shift+F3           | Next / previous match                           |       |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
-| Shift+Arrows            | Select text                                     |       |            |  ✓   |   ✓   |  ✓   |    ✓     |
-| Alt+Drag                | Rectangular selection                           |   ✓²  |            |  ✓   |       |      |          |
-| Ctrl+C                  | Copy selection / Cancel                         |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |    ✓     |
-| Ctrl+Shift+V            | Paste (via the terminal)                        |   ✓   |     ✓      |  ✓   |   ✓   |  ✓   |          |
-| Ctrl+X / Ctrl+V         | Cut / paste                                     |       |            |      |   ✓   |  ✓   |    ✓     |
-| Ctrl+H                  | Replace                                         |       |            |      |   ✓   |  ✓   |    ✓     |
-| Ctrl+G                  | Go to line                                      |       |     ✓      |      |   ✓   |  ✓   |    ✓     |
-| Ctrl+\\ / Ctrl+å        | Toggle comment                                  |       |            |      |   ✓   |  ✓   |    ✓     |
-| Shift+Alt+Down          | Duplicate line                                  |       |            |      |   ✓   |      |    ✓     |
-| Ctrl+D / Ctrl+Alt+D     | Add / skip multi-cursor                         |       |            |      |   ✓   |      |    ✓     |
-| Ctrl+L                  | Remove multi-cursor                             |       |            |      |   ✓   |      |    ✓     |
-| Ctrl+Z / Ctrl+Y         | Undo / redo                                     |       |            |      |   ✓   |  ✓   |    ✓     |
-| Ctrl+Q                  | Quit                                            |       |     ✓      |  ✓   |   ✓   |  ✓   |          |
+| Shortcut                | Action                                          | Shell | less / man | micro | nano | VSCodium |
+|-------------------------|-------------------------------------------------|:-----:|:----------:|:-----:|:----:|:--------:|
+| F1                      | Help (toggles the status bar in tmux)           |   ✓²  |     ✓      |   ✓   |  ✓   |          |
+| F2                      | Toggle tmux copy mode                           |   ✓²  |     ✓²     |   ✓²  |  ✓²  |          |
+| Alt+G                   | List key bindings                               |   ✓²  |            |   ✓   |      |          |
+| Alt+X                   | Cut command line to clipboard                   |   ✓   |            |       |      |          |
+| Ctrl+R                  | Interactive history search (hstr or fzf)        |   ✓   |            |       |      |          |
+| Ctrl+X Ctrl+E           | Edit command line in `$EDITOR` (runs on exit!)  |   ✓   |            |       |      |          |
+| Tab / Shift+Tab         | Cycle completions                               |   ✓   |            |       |      |          |
+| Ctrl+Space              | List completions                                |   ✓   |            |       |      |          |
+| Ctrl+Left / Ctrl+Right  | Jump word (add Shift to select)                 |   ✓   |     ✓      |   ✓   |  ✓   |    ✓     |
+| Ctrl+W, Ctrl+Backspace¹ | Delete word backwards                           |   ✓   |     ✓      |   ✓   |      |          |
+| Ctrl+Delete             | Delete word forwards                            |   ✓   |     ✓      |   ✓   |  ✓   |    ✓     |
+| Ctrl+U                  | Clear command line / delete line                |   ✓   |            |   ✓   |  ✓   |    ✓     |
+| Ctrl+F                  | Search (regex in less, tmux, micro)             |   ✓²  |     ✓      |   ✓   |  ✓   |    ✓     |
+| Ctrl+Alt+F              | Search (literal / backwards in less)            |   ✓²  |     ✓      |   ✓   |      |          |
+| F3 / Shift+F3           | Next / previous match                           |   ✓²  |     ✓      |   ✓   |  ✓   |    ✓     |
+| Shift+Arrows            | Select text                                     |   ✓²  |     ✓²     |   ✓   |  ✓   |    ✓     |
+| Alt+Drag                | Rectangular selection (Shift+Alt in Codium)     |   ✓²  |     ✓²     |   ✓²  |  ✓²  |    ✓     |
+| Ctrl+C                  | Copy selection / Cancel                         |   ✓   |     ✓      |   ✓   |  ✓   |    ✓     |
+| Ctrl+Shift+V            | Paste into terminal                             |   ✓   |     ✓      |   ✓   |  ✓   |          |
+| Ctrl+X / Ctrl+V         | Cut / paste                                     |       |            |   ✓   |  ✓   |    ✓     |
+| Ctrl+H                  | Replace                                         |       |            |   ✓   |  ✓   |    ✓     |
+| Ctrl+G                  | Go to line                                      |       |     ✓      |   ✓   |  ✓   |    ✓     |
+| Ctrl+\\ / Ctrl+å        | Toggle comment                                  |       |            |   ✓   |  ✓   |    ✓     |
+| Shift+Alt+Down          | Duplicate line                                  |       |            |   ✓   |      |    ✓     |
+| Ctrl+D / Ctrl+Alt+D     | Add / skip multi-cursor                         |       |            |   ✓   |      |    ✓     |
+| Ctrl+L                  | Remove multi-cursor                             |       |            |   ✓   |      |    ✓     |
+| Ctrl+Z / Ctrl+Y         | Undo / redo                                     |       |            |   ✓   |  ✓   |    ✓     |
+| Ctrl+Q                  | Quit                                            |       |     ✓      |   ✓   |  ✓   |          |
 
 ¹ GNOME Terminal sends Ctrl+Backspace as Ctrl+H. [keyd](https://github.com/rvaiya/keyd) remaps it to Ctrl+W there; see [.config/keyd/app.conf](.config/keyd/app.conf).
 
-² Only inside tmux.
+² Only inside tmux copy mode.
 
 ## Swenglish keyboard layout
 
