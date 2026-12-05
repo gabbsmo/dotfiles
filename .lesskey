@@ -10,6 +10,7 @@
 ^Q   quit
 
 # F1
+\k1 help
 ^[OP help
 
 # F3, Shift+F3
@@ -52,9 +53,6 @@
 ^[[1;5C word-right
 \kL     word-left
 ^[[1;5D word-left
-
-# Ctrl+U
-^U abort
 
 # You may bind Escape to abort (e.g. search) 
 # but you need to press it twice.

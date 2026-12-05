@@ -40,7 +40,7 @@ The goal is that the same key does the same thing in the shell, less / man, tmux
 | Ctrl+Left / Ctrl+Right  | Jump word (add Shift to select)                 |   ✓   |     ✓      |   ✓   |  ✓   |    ✓     |
 | Ctrl+W, Ctrl+Backspace¹ | Delete word backwards                           |   ✓   |     ✓      |   ✓   |      |          |
 | Ctrl+Delete             | Delete word forwards                            |   ✓   |     ✓      |   ✓   |  ✓   |    ✓     |
-| Ctrl+U                  | Clear command line / delete line                |   ✓   |            |   ✓   |  ✓   |    ✓     |
+| Ctrl+U                  | Clear command line / delete line                |   ✓   |     ✓      |   ✓   |  ✓   |    ✓     |
 | Ctrl+F                  | Search (regex in less, tmux, micro)             |   ✓²  |     ✓      |   ✓   |  ✓   |    ✓     |
 | Ctrl+Alt+F              | Search (literal / backwards in less)            |   ✓²  |     ✓      |   ✓   |      |          |
 | F3 / Shift+F3           | Next / previous match                           |   ✓²  |     ✓      |   ✓   |  ✓   |    ✓     |

@@ -213,12 +213,12 @@ if command -v xclip > /dev/null; then
 	    fi
 	}
 
-	# Stops tty from overriding C-u as unix-line-discard
-	# Readline still has Ctrl+x Backspace for backward-kill-line
-	stty kill undef 
+	# I would like to have Ctrl+U as kill-whole-line,
+	# but any binding to Ctrl+U will cause the same
+	# to stop working in less. See '^U' in: man less
 	bind -x '"\C-x\C-k": _copy_to_clipboard'
-	bind    '"\C-u": kill-whole-line'
-	bind    '"\ex": "\C-x\C-k\C-u"'
+	bind    '"\C-x\C-w": kill-whole-line'
+	bind    '"\ex": "\C-x\C-k\C-x\C-w"'
 fi
 
 # Ctrl+W to delete words by separator characters and not just whitespace
