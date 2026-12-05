@@ -345,4 +345,5 @@ bind F15 findprevious all # Shift+F3
 bind ^U zap main
 bind ^H replace all
 bind ^G gotoline all
+bind ^W chopwordleft main
 bind ^\ comment main
