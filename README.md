@@ -27,38 +27,37 @@ The goal is that the same key does the same thing in the shell, less / man, tmux
 
 ## Keyboard shortcuts
 
-| Shortcut                | Action                                         | Shell | less / man | micro | nano | VSCodium |
-|-------------------------|------------------------------------------------|:-----:|:----------:|:-----:|:----:|:--------:|
-| F1                      | Help (toggles the status bar in tmux)          |   ✓²  |     ✓      |   ✓   |  ✓   |          |
-| F2                      | Toggle tmux copy mode                          |   ✓²  |     ✓²     |   ✓²  |  ✓²  |          |
-| Alt+G                   | List key bindings                              |   ✓²  |            |   ✓   |      |          |
-| Alt+X                   | Cut command line to clipboard                  |   ✓   |            |       |      |          |
-| Ctrl+R                  | Interactive history search (hstr or fzf)       |   ✓   |            |       |      |          |
-| Ctrl+X Ctrl+E           | Edit command line in `$EDITOR` (runs on exit!) |   ✓   |            |       |      |          |
-| Tab / Shift+Tab         | Cycle completions                              |   ✓   |            |       |      |          |
-| Ctrl+Space              | List completions                               |   ✓   |            |       |      |          |
-| Ctrl+Left / Ctrl+Right  | Jump word (add Shift to select)                |   ✓   |     ✓      |   ✓   |  ✓   |    ✓     |
-| Ctrl+W, Ctrl+Backspace¹ | Delete word backwards                          |   ✓   |     ✓      |   ✓   |  ✓   |    ✓     |
-| Ctrl+Delete             | Delete word forwards                           |   ✓   |     ✓      |   ✓   |  ✓   |    ✓     |
-| Ctrl+U                  | Clear command line / delete line               |   ✓   |     ✓      |   ✓   |  ✓   |    ✓     |
-| Ctrl+F                  | Search (regex in less, tmux, micro)            |   ✓²  |     ✓      |   ✓   |  ✓   |    ✓     |
-| Ctrl+Alt+F              | Search (literal / backwards in less)           |   ✓²  |     ✓      |   ✓   |      |          |
-| F3 / Shift+F3           | Next / previous match                          |   ✓²  |     ✓      |   ✓   |  ✓   |    ✓     |
-| Shift+Arrows            | Select text                                    |   ✓²  |     ✓²     |   ✓   |  ✓   |    ✓     |
-| Alt+Drag                | Rectangular selection (Shift+Alt in Codium)    |   ✓²  |     ✓²     |   ✓²  |  ✓²  |    ✓     |
-| Ctrl+C                  | Copy selection / Cancel                        |   ✓   |     ✓      |   ✓   |  ✓   |    ✓     |
-| Ctrl+Shift+V            | Paste into terminal                            |   ✓   |     ✓      |   ✓   |  ✓   |          |
-| Ctrl+X / Ctrl+V         | Cut / paste                                    |       |            |   ✓   |  ✓   |    ✓     |
-| Ctrl+H                  | Replace                                        |       |            |   ✓   |  ✓   |    ✓     |
-| Ctrl+G                  | Go to line                                     |       |     ✓      |   ✓   |  ✓   |    ✓     |
-| Ctrl+\\ / Ctrl+å        | Toggle comment                                 |       |            |   ✓   |  ✓   |    ✓     |
-| Shift+Alt+Down          | Duplicate line                                 |       |            |   ✓   |      |    ✓     |
-| Ctrl+D / Ctrl+Alt+D     | Add / skip multi-cursor                        |       |            |   ✓   |      |    ✓     |
-| Ctrl+L                  | Remove multi-cursor                            |       |            |   ✓   |      |    ✓     |
-| Ctrl+Z / Ctrl+Y         | Undo / redo                                    |       |            |   ✓   |  ✓   |    ✓     |
-| Ctrl+Q                  | Quit                                           |       |     ✓      |   ✓   |  ✓   |          |
+| Shortcut                | Action                                         | Shell | less / man | nano | micro | VSCodium |
+|-------------------------|------------------------------------------------|:-----:|:----------:|:----:|:-----:|:--------:|
+| F1                      | Help (toggles the status bar in tmux)          |   ✓²  |     ✓      |  ✓   |   ✓   |          |
+| F2                      | Toggle tmux copy mode                          |   ✓²  |     ✓²     |  ✓²  |   ✓²  |          |
+| Alt+G                   | List key bindings                              |   ✓²  |            |      |   ✓   |          |
+| Alt+X                   | Cut command line to clipboard                  |   ✓   |            |      |       |          |
+| Ctrl+R                  | History search                                 |   ✓   |            |      |       |          |
+| Ctrl+X Ctrl+E           | Edit command line in `$EDITOR` (runs on exit!) |   ✓   |            |      |       |          |
+| Tab / Shift+Tab         | Cycle completions                              |   ✓   |            |      |       |          |
+| Ctrl+Space              | List completions                               |   ✓   |            |      |       |          |
+| Ctrl+Left / Ctrl+Right  | Jump word (add Shift to select)                |   ✓   |     ✓      |  ✓   |   ✓   |    ✓     |
+| Ctrl+W, Ctrl+Backspace¹ | Delete word backwards                          |   ✓   |     ✓      |  ✓   |   ✓   |    ✓     |
+| Ctrl+Delete             | Delete word forwards                           |   ✓   |     ✓      |  ✓   |   ✓   |    ✓     |
+| Ctrl+U                  | Clear command line / delete line               |   ✓   |     ✓      |  ✓   |   ✓   |    ✓     |
+| Ctrl+F                  | Search (regex in less, tmux, micro)            |   ✓²  |     ✓      |  ✓   |   ✓   |    ✓     |
+| Ctrl+Alt+F              | Search (literal / backwards in less)           |   ✓²  |     ✓      |      |   ✓   |          |
+| F3 / Shift+F3           | Next / previous match                          |   ✓²  |     ✓      |  ✓   |   ✓   |    ✓     |
+| Shift+Arrows            | Select text                                    |   ✓²  |     ✓²     |  ✓   |   ✓   |    ✓     |
+| Alt+Drag                | Rectangular selection (Shift+Alt in Codium)    |   ✓²  |     ✓²     |  ✓²  |   ✓²  |    ✓     |
+| Ctrl+C                  | Copy selection / Cancel                        |   ✓   |     ✓      |      |   ✓   |    ✓     |
+| Ctrl+Shift+V, Ctrl+V¹   | Paste                                          |   ✓   |     ✓      |      |   ✓   |    ✓     |
+| Ctrl+H                  | Replace                                        |       |            |  ✓   |   ✓   |    ✓     |
+| Ctrl+G                  | Go to line                                     |       |     ✓      |  ✓   |   ✓   |    ✓     |
+| Ctrl+\\ / Ctrl+å        | Toggle comment                                 |       |            |  ✓   |   ✓   |    ✓     |
+| Shift+Alt+Down          | Duplicate line                                 |       |            |      |   ✓   |    ✓     |
+| Ctrl+D / Ctrl+Alt+D     | Add / skip multi-cursor                        |       |            |      |   ✓   |    ✓     |
+| Ctrl+L                  | Remove multi-cursor                            |       |            |      |   ✓   |    ✓     |
+| Ctrl+Z / Ctrl+Y         | Undo / redo                                    |       |            |  ✓   |   ✓   |    ✓     |
+| Ctrl+Q                  | Quit                                           |       |     ✓      |  ✓   |   ✓   |          |
 
-¹ GNOME Terminal sends Ctrl+Backspace as Ctrl+H. [keyd](https://github.com/rvaiya/keyd) remaps it to Ctrl+W there; see [.config/keyd/app.conf](.config/keyd/app.conf).
+¹ Requires [keyd](https://github.com/rvaiya/keyd). See [.config/keyd/app.conf](.config/keyd/app.conf)
 
 ² Only inside tmux copy mode.
 
@@ -103,7 +102,7 @@ Avoid running tmux inside tmux, for example over SSH to a machine that also uses
 
 ### keyd (GNOME on Debian Trixie)
 
-`keyd` is only needed to make Ctrl+Backspace delete a word in GNOME Terminal. The Debian Trixie package (2.5.0) ships a GNOME extension that Trixie's GNOME Shell doesn't support, so GNOME users need to [install keyd from source](https://github.com/rvaiya/keyd). It also needs a root config in `/etc/keyd/default.conf`; see the comments in [.config/keyd/app.conf](.config/keyd/app.conf).
+The Debian Trixie package `keyd-application-mapper` (2.5.0) ships a GNOME extension that Trixie's GNOME Shell doesn't support, so GNOME users need to [install keyd from source](https://github.com/rvaiya/keyd). See the comments in [.config/keyd/app.conf](.config/keyd/app.conf).
 
 ## PowerShell (Windows)
 

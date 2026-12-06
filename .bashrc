@@ -203,9 +203,7 @@ fi
 # If you prefer nano you can pipe input using: ls | nano -
 
 # Alt+X to cut command line to both killring and clipboard
-# Alt+K to kill whole line
-# Use Ctrl+C to terminate line without copying
-# Does not work in less/man. Instead you can use tmux's copy mode.
+# Does not work outside readline. Instead you can use tmux's copy mode.
 if command -v xclip > /dev/null; then
 	_copy_to_clipboard() {
 	    if [ -n "$READLINE_LINE" ]; then
@@ -213,54 +211,32 @@ if command -v xclip > /dev/null; then
 	    fi
 	}
 
-	# I would like to have Ctrl+U as kill-whole-line,
+	# Tried to bind Ctrl+U as kill-whole-line,
 	# but any binding to Ctrl+U will cause the same
 	# to stop working in less. See '^U' in: man less
+	# 
+	# Might as well learn to use Ctrl+U and Ctrl+K.
 	bind -x '"\C-x\C-k": _copy_to_clipboard'
 	bind    '"\C-x\C-w": kill-whole-line'
 	bind    '"\ex": "\C-x\C-k\C-x\C-w"'
 fi
 
-# Ctrl+W to delete words by separator characters and not just whitespace
-# Alt+Backspace does this by default, but doesn't work in tmux command prompt
-stty werase undef # Stops tty from overriding C-w as unix-word-rubout
-bind '"\C-w": backward-kill-word'
+# Enable Ctrl+V and Ctrl+Backspace. See ~/.config/keyd/app.conf
+if command -v keyd-application-mapper > /dev/null; then
+	# Enable Ctrl+Q as quoted-insert
+	# Disable Ctrl+S/Ctrl+Q pause/resume output
+	# Ctrl+V is default, but overridden by keyd
+	stty -ixon
+
+	# Ctrl+W to delete words by separator characters and not just whitespace
+	# Alt+Backspace does this by default, but doesn't work in tmux command prompt
+	# keyd can send Ctrl+Backspace as Ctrl+W
+	stty werase undef # Stops tty from overriding C-w as unix-word-rubout
+	bind '"\C-w": backward-kill-word'
+fi
 
 # Welcome message for tmux
 if [ -n "$TMUX" ] && [ -z "$_hide_help" ]; then
 	printf "F1: Help\n"
 	printf "You can hide this message by launching: tmux new-session -e _hide_help=1\n"
 fi
-
-# TL;DR: Use Ctrl+C to copy and Ctrl+Shift+V to paste.
-# 
-# Programs that have their own keyboard handling may have their own Ctrl+V support,
-# like micro. But 99.9% of the time they do not. Notably, Ctrl+V paste does not
-# work in less and man. 
-# 
-# You are better off using Ctrl+Shift+V all the time, as it works consistently
-# from terminal emulators, even in programs that handle Ctrl+V.
-#
-# Micro and tmux can bind Ctrl+C to copy to clipboard. Ctrl+Shift+C
-# does not work because it is captured by the terminal emulator.
-# 
-# Keyboard selection is available through tmux's copy mode.
-#
-# _paste_from_clipboard() {
-# 	local t
-# 	t="$(xclip -o -selection clipboard)"
-# 
-# 	if [ -n "$t" ]; then
-# 		READLINE_LINE="${READLINE_LINE:0:READLINE_POINT}${t}${READLINE_LINE:READLINE_POINT}"
-# 		READLINE_POINT=$((READLINE_POINT + ${#t}))
-# 	fi
-# }
-# bind -x '"\ev": _paste_from_clipboard'
-# 
-# # stty lnext undef:
-# #  - Remove the default Ctrl+V binding to 'Literal next' from tty
-# # -ixon:
-# #  - Disable Ctrl+S/Ctrl+Q pause/resume output
-# #  - Ctrl+Q can still be used for quoted-insert
-# stty lnext undef -ixon
-# bind -x '"\C-v": _paste_from_clipboard'
