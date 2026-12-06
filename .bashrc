@@ -221,18 +221,19 @@ if command -v xclip > /dev/null; then
 	bind    '"\ex": "\C-x\C-k\C-x\C-w"'
 fi
 
-# Enable Ctrl+V and Ctrl+Backspace. See ~/.config/keyd/app.conf
+# Ctrl+W to delete words by separator characters and not just whitespace
+# Alt+Backspace does this by default, but doesn't work in tmux command prompt
+# keyd can send Ctrl+Backspace as Ctrl+W. See ~/.config/keyd/app.conf
+stty werase undef # Stops tty from overriding C-w as unix-word-rubout
+bind '"\C-w": backward-kill-word'
+
+# Ctrl+V to paste 
 if command -v keyd-application-mapper > /dev/null; then
 	# Enable Ctrl+Q as quoted-insert
 	# Disable Ctrl+S/Ctrl+Q pause/resume output
-	# Ctrl+V is default, but overridden by keyd
+	# Ctrl+V is default but keyd overrides it
+	# See See ~/.config/keyd/app.conf
 	stty -ixon
-
-	# Ctrl+W to delete words by separator characters and not just whitespace
-	# Alt+Backspace does this by default, but doesn't work in tmux command prompt
-	# keyd can send Ctrl+Backspace as Ctrl+W
-	stty werase undef # Stops tty from overriding C-w as unix-word-rubout
-	bind '"\C-w": backward-kill-word'
 fi
 
 # Welcome message for tmux
