@@ -2,18 +2,19 @@
 	"Alt-/": "lua:comment.comment", // Added by comment plugin. Remap to w/e if you want.
 	"Alt-;": "PlayMacro", // Same as nano. Default: Ctrl+J
 	"Alt-:": "ToggleMacro", // Same as nano. Default: Ctrl+U
-	"AltShiftDown": "DuplicateLine", // Default: Ctrl+D
 	"Alt-w": "NextSplit", // Default: Ctrl+W
 	"Ctrl-d": "SpawnMultiCursor",
 	"Ctrl-Alt-d": "SkipMultiCursor",
-	"Ctrl-l": "RemoveMultiCursor", // Shift+Alt+d doesn't work, and Ctrl+L is available
+	"Ctrl-l": "RemoveMultiCursor",
 	"Ctrl-Alt-f": "FindLiteral",
-	"Ctrl-f": "Find", // less search is always regex so we should get used to it being the default
+	"Ctrl-f": "Find",
 	"Ctrl-g": "command-edit:goto ",
 	"Ctrl-p": "CommandMode",
-	"Ctrl-w": "DeleteWordLeft", // All prompts can delete word with Ctrl+W. Use keyd-application-mapper to reroute Ctrl+Backspace key in terminal.
+	"Ctrl-w": "DeleteWordLeft",
 	"Ctrl-Delete": "DeleteWordRight",
 	"Ctrl-u": "DeleteLine",
+	"Ctrl-j": "lua:comment.comment",
+	"Ctrl-Alt-j": "DuplicateLine",
 	"Ctrl-Shift-End": "SelectToEnd",
 	"Ctrl-Shift-Home": "SelectToStart",
 	"CtrlBackslash": "lua:comment.comment",
@@ -27,6 +28,7 @@
 	// - l = Literal
 	// - a = All
 	"OldBackspace": "command-edit:replace -l -a ", // Ctrl+H
+	"Ctrl-h": "command-edit:replace -l -a ",
 	
 	"command": {
 		"Ctrl-c": "AbortCommand"

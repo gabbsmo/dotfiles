@@ -72,15 +72,15 @@ Copy or symlink the files into `$HOME`.
 Most packages are in the Debian repositories:
 
 ```sh
-sudo apt install tmux micro hstr   # or fzf instead of hstr
+sudo apt install hstr micro tmux
 ```
 
 `xclip`, which the clipboard shortcuts rely on, usually comes preinstalled with the default Debian desktop. If it's missing, install it too.
 
 `tmux` and `micro` are optional but highly recommended:
 
-- **tmux** gives you copy mode (F2): select text with Shift+Arrows or the mouse, search with Ctrl+F, and copy with Ctrl+C. It works on any output, including `less` and `man`. Without it there is no keyboard selection outside the editor.
 - **micro** is set as `$EDITOR`. Unlike nano it uses the system clipboard, reads from a pipe, and can rebind nearly every key. nano works with this config but has fewer of the shortcuts.
+- **tmux** gives you copy mode (F2): select text with Shift+Arrows or the mouse, search with Ctrl+F, and copy with Ctrl+C. It works on any output, including `less` and `man`. Without it there is no keyboard selection outside the editor.
 
 ### Start tmux with the terminal
 
@@ -92,17 +92,19 @@ tmux new-session
 
 Each window and tab gets its own session, and the session is closed when you close the window or tab.
 
-### Persistent (SSH) sessions and tmux nesting
+### keyd (optional)
+
+Keyd allows binding Ctrl+Backspace and Ctrl+V via system daemon as this is not possible in the terminal enviornment.
+
+The Debian Trixie package `keyd-application-mapper` (2.5.0) ships a GNOME extension that Trixie's GNOME Shell doesn't support, so GNOME users need to [install keyd from source](https://github.com/rvaiya/keyd). See the comments in [.config/keyd/app.conf](.config/keyd/app.conf).
+
+## Persistent (SSH) sessions and tmux nesting
 
 > Beware: I have not tested my setup with remote server administration at all.
 
 This config uses tmux to improve the terminal, not to keep sessions alive. `destroy-unattached` ends a session as soon as you detach. That makes your terminal emulator work "as usual". For sessions that survive a dropped SSH connection, you can use something like [dtach](https://github.com/crigler/dtach).
 
 Avoid running tmux inside tmux, for example over SSH to a machine that also uses this config. The outer tmux catches F1, F2, Alt+G and the mouse before the inner one gets them.
-
-### keyd (GNOME on Debian Trixie)
-
-The Debian Trixie package `keyd-application-mapper` (2.5.0) ships a GNOME extension that Trixie's GNOME Shell doesn't support, so GNOME users need to [install keyd from source](https://github.com/rvaiya/keyd). See the comments in [.config/keyd/app.conf](.config/keyd/app.conf).
 
 ## PowerShell (Windows)
 
