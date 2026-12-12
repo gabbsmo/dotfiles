@@ -186,7 +186,7 @@ else
 fi
 
 # less settings:
-# - R = coloring
+# - R = formatting
 # - F = quit if one screen
 # - K = quit with Ctrl+C
 export LESS='-RF --incsearch'
