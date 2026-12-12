@@ -188,10 +188,14 @@ fi
 # less settings:
 # - R = coloring
 # - F = quit if one screen
+# - K = quit with Ctrl+C
 export LESS='-RF --incsearch'
 if [ -n "$TMUX" ]; then
 	export LESS="$LESS --mouse --wheel-lines 5"
 fi
+alias less='less -K'
+export PAGER="less $LESS -K"
+export MANPAGER="less $LESS"
 
 # Text editor that (unlike nano):
 # - Integrates with the system clipboard
